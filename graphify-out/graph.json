@@ -1,0 +1,296 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": ".mcp.json",
+      "file_type": "code",
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_config_file"
+      },
+      "_origin": "ast",
+      "id": "mcp",
+      "community": 1,
+      "norm_label": ".mcp.json"
+    },
+    {
+      "label": "quotes",
+      "file_type": "code",
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_server"
+      },
+      "_origin": "ast",
+      "id": "mcp_mcp_server_quotes",
+      "community": 1,
+      "norm_label": "quotes"
+    },
+    {
+      "label": "uv",
+      "file_type": "code",
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "metadata": {
+        "mcp_kind": "mcp_command"
+      },
+      "_origin": "ast",
+      "id": "mcp_command_uv",
+      "community": 1,
+      "norm_label": "uv"
+    },
+    {
+      "label": "summit-ai-mcp-demo",
+      "file_type": "code",
+      "type": "package",
+      "ecosystem": "python",
+      "source_file": "pyproject.toml",
+      "source_location": "L1",
+      "version": "0.1.0",
+      "_origin": "ast",
+      "id": "pkg_summit_ai_mcp_demo",
+      "community": 3,
+      "norm_label": "summit-ai-mcp-demo"
+    },
+    {
+      "label": "quote_mcp_server.py",
+      "file_type": "code",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server",
+      "community": 0,
+      "norm_label": "quote_mcp_server.py"
+    },
+    {
+      "label": "_load_quotes()",
+      "file_type": "code",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_load_quotes",
+      "community": 0,
+      "norm_label": "_load_quotes()"
+    },
+    {
+      "label": "list_categories()",
+      "file_type": "code",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_list_categories",
+      "community": 2,
+      "norm_label": "list_categories()"
+    },
+    {
+      "label": "get_quote()",
+      "file_type": "code",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_get_quote",
+      "community": 0,
+      "norm_label": "get_quote()"
+    },
+    {
+      "label": "Quote MCP server.  A minimal Model Context Protocol server for the talk \"Custom",
+      "file_type": "rationale",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_rationale_1",
+      "community": 0,
+      "norm_label": "quote mcp server.  a minimal model context protocol server for the talk \"custom"
+    },
+    {
+      "label": "Load the curated quotes from disk on every call.      Reading per call keeps the",
+      "file_type": "rationale",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_rationale_34",
+      "community": 0,
+      "norm_label": "load the curated quotes from disk on every call.      reading per call keeps the"
+    },
+    {
+      "label": "List the categories that have at least one quote, comma-separated.",
+      "file_type": "rationale",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_rationale_45",
+      "community": 2,
+      "norm_label": "list the categories that have at least one quote, comma-separated."
+    },
+    {
+      "label": "Return a random quote for the given category.      Returns an empty string when",
+      "file_type": "rationale",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "quote_server_quote_mcp_server_rationale_52",
+      "community": 0,
+      "norm_label": "return a random quote for the given category.      returns an empty string when"
+    },
+    {
+      "label": "try_server.py",
+      "file_type": "code",
+      "source_file": "try_server.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "try_server",
+      "community": 1,
+      "norm_label": "try_server.py"
+    },
+    {
+      "label": "a_main()",
+      "file_type": "code",
+      "source_file": "try_server.py",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "try_server_a_main",
+      "community": 1,
+      "norm_label": "a_main()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "mcp",
+      "target": "mcp_mcp_server_quotes"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "try_server.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "try_server",
+      "target": "mcp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".mcp.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "context": "command",
+      "source": "mcp_mcp_server_quotes",
+      "target": "mcp_command_uv"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server",
+      "target": "quote_server_quote_mcp_server_get_quote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server",
+      "target": "quote_server_quote_mcp_server_list_categories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server",
+      "target": "quote_server_quote_mcp_server_load_quotes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server_rationale_1",
+      "target": "quote_server_quote_mcp_server",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server_get_quote",
+      "target": "quote_server_quote_mcp_server_load_quotes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server_list_categories",
+      "target": "quote_server_quote_mcp_server_load_quotes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server_rationale_34",
+      "target": "quote_server_quote_mcp_server_load_quotes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server_rationale_45",
+      "target": "quote_server_quote_mcp_server_list_categories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "quote_server/quote_mcp_server.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "quote_server_quote_mcp_server_rationale_52",
+      "target": "quote_server_quote_mcp_server_get_quote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "try_server.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "try_server",
+      "target": "try_server_a_main",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

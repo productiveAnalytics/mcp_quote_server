@@ -1,0 +1,37 @@
+{
+  ".claude/settings.local.json": {
+    "mtime": 1786378659.5585418,
+    "ast_hash": "8090b78c745e485655c79acf97c2853a",
+    "semantic_hash": "8090b78c745e485655c79acf97c2853a"
+  },
+  ".mcp.json": {
+    "mtime": 1784672862.1107152,
+    "ast_hash": "eb54ee896b421dbaf943d8c2220e138d",
+    "semantic_hash": "eb54ee896b421dbaf943d8c2220e138d"
+  },
+  "pyproject.toml": {
+    "mtime": 1784667570.953697,
+    "ast_hash": "ef9c770f7561688ed7516479bada7243",
+    "semantic_hash": "ef9c770f7561688ed7516479bada7243"
+  },
+  "quote_server/quote_mcp_server.py": {
+    "mtime": 1784667570.953697,
+    "ast_hash": "6ecc7cd6ba8486ee77483d6e2616ee4b",
+    "semantic_hash": "6ecc7cd6ba8486ee77483d6e2616ee4b"
+  },
+  "quotes.json": {
+    "mtime": 1784667570.953697,
+    "ast_hash": "429c359c6f9e580115c68213b184e728",
+    "semantic_hash": "429c359c6f9e580115c68213b184e728"
+  },
+  "try_server.py": {
+    "mtime": 1785297268.8672152,
+    "ast_hash": "d3de67e595be7a012443f4fb73f483c4",
+    "semantic_hash": "d3de67e595be7a012443f4fb73f483c4"
+  },
+  "README.md": {
+    "mtime": 1784673414.730363,
+    "ast_hash": "72923d6ef1d6243d2d3012b8a6e8250b",
+    "semantic_hash": "72923d6ef1d6243d2d3012b8a6e8250b"
+  }
+}

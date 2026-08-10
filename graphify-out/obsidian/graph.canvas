@@ -1,0 +1,250 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Quote MCP Server Core",
+      "x": 0,
+      "y": 0,
+      "width": 660,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_rationale_34",
+      "type": "file",
+      "file": "Load the curated quotes from disk on every call.      Reading per call keeps the.md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_rationale_1",
+      "type": "file",
+      "file": "Quote MCP server.  A minimal Model Context Protocol server for the talk Custom.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_rationale_52",
+      "type": "file",
+      "file": "Return a random quote for the given category.      Returns an empty string when.md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_load_quotes",
+      "type": "file",
+      "file": "_load_quotes().md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_get_quote",
+      "type": "file",
+      "file": "get_quote().md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server",
+      "type": "file",
+      "file": "quote_mcp_server.py.md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "MCP Wiring and Smoke Test",
+      "x": 740,
+      "y": 0,
+      "width": 660,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_mcp",
+      "type": "file",
+      "file": ".mcp.json.md",
+      "x": 760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_try_server_a_main",
+      "type": "file",
+      "file": "a_main().md",
+      "x": 960,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_mcp_mcp_server_quotes",
+      "type": "file",
+      "file": "quotes.md",
+      "x": 1160,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_try_server",
+      "type": "file",
+      "file": "try_server.py.md",
+      "x": 760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_mcp_command_uv",
+      "type": "file",
+      "file": "uv.md",
+      "x": 960,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "List Categories Tool",
+      "x": 0,
+      "y": 480,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_rationale_45",
+      "type": "file",
+      "file": "List the categories that have at least one quote, comma-separated..md",
+      "x": 20,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_quote_server_quote_mcp_server_list_categories",
+      "type": "file",
+      "file": "list_categories().md",
+      "x": 220,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "Demo Dependency Reference",
+      "x": 740,
+      "y": 480,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_pkg_summit_ai_mcp_demo",
+      "type": "file",
+      "file": "summit-ai-mcp-demo.md",
+      "x": 760,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_mcp_mcp_mcp_server_quotes",
+      "fromNode": "n_mcp",
+      "toNode": "n_mcp_mcp_server_quotes",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_mcp_try_server",
+      "fromNode": "n_mcp",
+      "toNode": "n_try_server",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_mcp_mcp_server_quotes_mcp_command_uv",
+      "fromNode": "n_mcp_mcp_server_quotes",
+      "toNode": "n_mcp_command_uv",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_quote_server_quote_mcp_server_get_quote",
+      "fromNode": "n_quote_server_quote_mcp_server",
+      "toNode": "n_quote_server_quote_mcp_server_get_quote",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_quote_server_quote_mcp_server_list_categories",
+      "fromNode": "n_quote_server_quote_mcp_server",
+      "toNode": "n_quote_server_quote_mcp_server_list_categories",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_quote_server_quote_mcp_server_load_quotes",
+      "fromNode": "n_quote_server_quote_mcp_server",
+      "toNode": "n_quote_server_quote_mcp_server_load_quotes",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_quote_server_quote_mcp_server_rationale_1",
+      "fromNode": "n_quote_server_quote_mcp_server",
+      "toNode": "n_quote_server_quote_mcp_server_rationale_1",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_load_quotes_quote_server_quote_mcp_server_get_quote",
+      "fromNode": "n_quote_server_quote_mcp_server_load_quotes",
+      "toNode": "n_quote_server_quote_mcp_server_get_quote",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_load_quotes_quote_server_quote_mcp_server_list_categories",
+      "fromNode": "n_quote_server_quote_mcp_server_load_quotes",
+      "toNode": "n_quote_server_quote_mcp_server_list_categories",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_load_quotes_quote_server_quote_mcp_server_rationale_34",
+      "fromNode": "n_quote_server_quote_mcp_server_load_quotes",
+      "toNode": "n_quote_server_quote_mcp_server_rationale_34",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_list_categories_quote_server_quote_mcp_server_rationale_45",
+      "fromNode": "n_quote_server_quote_mcp_server_list_categories",
+      "toNode": "n_quote_server_quote_mcp_server_rationale_45",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_quote_server_quote_mcp_server_get_quote_quote_server_quote_mcp_server_rationale_52",
+      "fromNode": "n_quote_server_quote_mcp_server_get_quote",
+      "toNode": "n_quote_server_quote_mcp_server_rationale_52",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_try_server_try_server_a_main",
+      "fromNode": "n_try_server",
+      "toNode": "n_try_server_a_main",
+      "label": "contains [EXTRACTED]"
+    }
+  ]
+}

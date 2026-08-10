@@ -1,0 +1,23 @@
+{
+  "files": [
+    ".mcp.json.md",
+    ".obsidian/graph.json",
+    "List the categories that have at least one quote, comma-separated..md",
+    "Load the curated quotes from disk on every call.      Reading per call keeps the.md",
+    "Quote MCP server.  A minimal Model Context Protocol server for the talk Custom.md",
+    "Return a random quote for the given category.      Returns an empty string when.md",
+    "_COMMUNITY_Demo Dependency Reference.md",
+    "_COMMUNITY_List Categories Tool.md",
+    "_COMMUNITY_MCP Wiring and Smoke Test.md",
+    "_COMMUNITY_Quote MCP Server Core.md",
+    "_load_quotes().md",
+    "a_main().md",
+    "get_quote().md",
+    "list_categories().md",
+    "quote_mcp_server.py.md",
+    "quotes.md",
+    "summit-ai-mcp-demo.md",
+    "try_server.py.md",
+    "uv.md"
+  ]
+}
