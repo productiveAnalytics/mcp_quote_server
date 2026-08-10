@@ -18,7 +18,7 @@ from mcp.client.stdio import stdio_client
 SERVER = Path(__file__).resolve().parent / "quote_server" / "quote_mcp_server.py"
 
 
-async def main() -> None:
+async def a_main() -> None:
     # Launch the server with the same interpreter running this script.
     params = StdioServerParameters(command=sys.executable, args=[str(SERVER)])
 
@@ -41,4 +41,4 @@ async def main() -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    asyncio.run(a_main())
