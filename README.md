@@ -95,3 +95,17 @@ Run `claude` in the repo and approve the project server when prompted, then:
 ```
 
 Verify anytime with inside claude with  `/mcp`
+
+## Part 3: Graphify the codebase
+
+Use lower-cost model like minimax3 using Ollama in Claude code
+```bash
+ollama launch claude --model minimax-m3:cloud
+```
+
+Graphify the codebase inside ~/Dev/Python/mcp_quote_server, using skill
+```
+/graphify .
+```
+
+The code-base graph would be available inside folder `graphify-out`
